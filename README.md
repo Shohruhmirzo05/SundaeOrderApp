@@ -1,7 +1,5 @@
 # Sundae Order Application
 
-## Student ID: 00019141
-
 ## Product Type: Sundae (Ice Cream Sundae)
 
 ## Description
